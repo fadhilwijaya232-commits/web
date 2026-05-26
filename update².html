@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sewa Panel Pterodactyl Bot WhatsApp premium. Server high speed, uptime 99.9%, garansi 30 hari.">
+<title>Panel Pterodactyl Bot WhatsApp | Garansi 30 Hari</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #05010d;
+  color: #f1f5f9;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 20%, rgba(147, 51, 234, 0.3) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.3) 0%, transparent 50%);
+  animation: float 20s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes float {
+ 0%, 100% { transform: translate(0, 0); }
+ 50% { transform: translate(-20px, -20px); }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 80px;
+  animation: fadeInUp 0.8s ease;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #c084fc 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.tag {
+  display: inline-block;
+  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+  padding: 12px 30px;
+  border-radius: 100px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(147, 51, 234, 0.4);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+ 0%, 100% { box-shadow: 0 10px 30px rgba(147, 51, 234, 0.4); }
+ 50% { box-shadow: 0 10px 40px rgba(147, 51, 234, 0.6); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-bottom: 80px;
+}
+
+.card {
+  background: rgba(30, 20, 50, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(147, 51, 234, 0.3);
+  border-radius: 24px;
+  padding: 35px 30px;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.8s ease backwards;
+}
+
+.card:nth-child(1) { animation-delay: 0.1s; }
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.3s; }
+.card:nth-child(4) { animation-delay: 0.4s; }
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #9333ea;
+  box-shadow: 0 20px 40px rgba(147, 51, 234, 0.3);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  color: #c084fc;
+  margin-bottom: 12px;
+}
+
+.pricing-box {
+  background: rgba(30, 20, 50, 0.7);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(147, 51, 234, 0.4);
+  border-radius: 30px;
+  padding: 60px 40px;
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeInUp 0.8s ease 0.5s backwards;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin: 40px 0;
+}
+
+.price-card {
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(147, 51, 234, 0.3);
+  border-radius: 20px;
+  padding: 25px 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.price-card:hover {
+  border-color: #9333ea;
+  transform: scale(1.05);
+}
+
+.price-card.selected {
+  border-color: #ec4899;
+  background: rgba(236, 72, 153, 0.1);
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+}
+
+.price-card .badge-popular {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.price-amount {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 12px 0 5px;
+}
+
+.price-amount small {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.price-spec {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.guarantee-badge {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.2) 0%, rgba(236, 72, 153, 0.2) 100%);
+  padding: 18px;
+  border-radius: 15px;
+  margin: 35px 0;
+  font-weight: 600;
+  border: 1px solid rgba(147, 51, 234, 0.3);
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+  color: white;
+  padding: 18px 50px;
+  border-radius: 100px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(147, 51, 234, 0.4);
+  cursor: pointer;
+  border: none;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(147, 51, 234, 0.6);
+}
+
+.payment-section {
+  background: rgba(30, 20, 50, 0.7);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(147, 51, 234, 0.4);
+  border-radius: 25px;
+  padding: 50px 40px;
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeInUp 0.8s ease 0.6s backwards;
+}
+
+.payment-box {
+  background: rgba(0,0,0,0.4);
+  border-radius: 18px;
+  padding: 30px;
+  margin: 25px 0;
+}
+
+.payment-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 12px 0;
+}
+
+.copy-btn {
+  background: rgba(147, 51, 234, 0.3);
+  border: 1px solid #9333ea;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  background: #9333ea;
+}
+
+footer {
+  text-align: center;
+  margin-top: 80px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(147, 51, 234, 0.3);
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: rgba(30, 20, 50, 0.95);
+  border: 2px solid #9333ea;
+  border-radius: 25px;
+  padding: 40px;
+  max-width: 500px;
+  width: 90%;
+  animation: scaleIn 0.3s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal input, .modal textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(147, 51, 234, 0.3);
+  border-radius: 12px;
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.modal input:focus, .modal textarea:focus {
+  outline: none;
+  border-color: #9333ea;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-secondary {
+  flex: 1;
+  padding: 14px;
+  background: rgba(147, 51, 234, 0.2);
+  border: 1px solid #9333ea;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.5rem; }
+  .price-grid { grid-template-columns: repeat(2, 1fr); }
+  .container { padding: 30px 15px; }
+  .pricing-box, .payment-section { padding: 40px 25px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <section class="hero">
+    <h1>PANEL PTERODACTYL</h1>
+    <p>Panel Bot WhatsApp Premium - Cepat, Stabil, Anti Lag</p>
+    <div class="tag">🔥 Garansi Awet 1 Bulan Penuh</div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="card-icon">⚡</div>
+      <h3>Server High Speed</h3>
+      <p>CPU & RAM dedicated. Bot jalan 24/7 tanpa lemot.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🛡️</div>
+      <h3>Uptime 99.9%</h3>
+      <p>Panel jarang down. Kalau ada masalah, langsung diganti.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎮</div>
+      <h3>Full Control Panel</h3>
+      <p>Akses penuh Pterodactyl. Install script, restart, cek log sendiri.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💬</div>
+      <h3>Support 24/7</h3>
+      <p>Admin fast response. Bantu setup dari nol sampai bot jalan.</p>
+    </div>
+  </section>
+
+  <section class="pricing-box">
+    <h2>Pilih Paket Panel</h2>
+    
+    <div class="price-grid" id="priceGrid">
+      <div class="price-card" data-price="2000" data-spec="1GB RAM">
+        <div class="price-amount">Rp 2K<small>/30hr</small></div>
+        <div class="price-spec">1GB RAM</div>
+      </div>
+      
+      <div class="price-card selected" data-price="3000" data-spec="2GB RAM">
+        <div class="badge-popular">BEST VALUE</div>
+        <div class="price-amount">Rp 3K<small>/30hr</small></div>
+        <div class="price-spec">2GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="4000" data-spec="3GB RAM">
+        <div class="price-amount">Rp 4K<small>/30hr</small></div>
+        <div class="price-spec">3GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="5000" data-spec="4GB RAM">
+        <div class="price-amount">Rp 5K<small>/30hr</small></div>
+        <div class="price-spec">4GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="6000" data-spec="5GB RAM">
+        <div class="price-amount">Rp 6K<small>/30hr</small></div>
+        <div class="price-spec">5GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="7000" data-spec="6GB RAM">
+        <div class="price-amount">Rp 7K<small>/30hr</small></div>
+        <div class="price-spec">6GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="8000" data-spec="7GB RAM">
+        <div class="price-amount">Rp 8K<small>/30hr</small></div>
+        <div class="price-spec">7GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="9000" data-spec="8GB RAM">
+        <div class="price-amount">Rp 9K<small>/30hr</small></div>
+        <div class="price-spec">8GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="10000" data-spec="9GB RAM">
+        <div class="price-amount">Rp 10K<small>/30hr</small></div>
+        <div class="price-spec">9GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="11000" data-spec="10GB RAM">
+        <div class="price-amount">Rp 11K<small>/30hr</small></div>
+        <div class="price-spec">10GB RAM</div>
+      </div>
+      
+      <div class="price-card" data-price="13000" data-spec="Unlimited RAM">
+        <div class="price-amount">Rp 13K<small>/30hr</small></div>
+        <div class="price-spec">Unlimited RAM</div>
+      </div>
+    </div>
+
+    <div class="guarantee-badge">
+      ✅ GARANSI 100% - Panel aktif 30 hari penuh. Mati sebelum waktu? Ganti gratis!
+    </div>
+
+    <button class="btn-whatsapp" onclick="openOrderModal()">
+      Order Sekarang
+    </button>
+  </section>
+
+  <section class="payment-section">
+    <h3>💳 Pembayaran</h3>
+    <p>Transfer ke nomor berikut atas nama:</p>
+    
+    <div class="payment-box">
+      <div class="payment-number" id="phoneNumber">083121042214</div>
+      <div class="payment-name">Muhammad Marsel Fadhil Wijaya</div>
+      <button class="copy-btn" onclick="copyNumber()">Salin Nomor</button>
+    </div>
+    
+    <p style="color: #94a3b8; margin-top: 15px;">
+      Setelah transfer, kirim bukti ke WhatsApp untuk aktivasi cepat
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Panel Pterodactyl ID. Terpercaya & Aman</p>
+  </footer>
+</div>
+
+<!-- Modal Order -->
+<div class="modal" id="orderModal">
+  <div class="modal-content">
+    <h3 style="margin-bottom: 20px;">Form Order Cepat</h3>
+    <input type="text" id="orderName" placeholder="Nama kamu" required>
+    <input type="text" id="orderWA" placeholder="Nomor WhatsApp" required>
+    <input type="text" id="orderPackage" readonly>
+    <textarea id="orderNote" placeholder="Catatan tambahan (opsional)" rows="3"></textarea>
+    
+    <div class="modal-buttons">
+      <button class="btn-secondary" onclick="closeOrderModal()">Batal</button>
+      <button class="btn-whatsapp" style="flex: 1;" onclick="submitOrder()">Kirim Order</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let selectedPackage = { price: '3000', spec: '2GB RAM' };
+
+document.querySelectorAll('.price-card').forEach(card => {
+  card.addEventListener('click', function() {
+    document.querySelectorAll('.price-card').forEach(c => c.classList.remove('selected'));
+    this.classList.add('selected');
+    selectedPackage = {
+      price: this.dataset.price,
+      spec: this.dataset.spec
+    };
+  });
+});
+
+function openOrderModal() {
+  document.getElementById('orderPackage').value = `Paket ${selectedPackage.spec} - Rp ${selectedPackage.price}`;
+  document.getElementById('orderModal').classList.add('active');
+}
+
+function closeOrderModal() {
+  document.getElementById('orderModal').classList.remove('active');
+}
+
+function submitOrder() {
+  const name = document.getElementById('orderName').value;
+  const wa = document.getElementById('orderWA').value;
+  const pkg = document.getElementById('orderPackage').value;
+  const note = document.getElementById('orderNote').value;
+  
+  if (!name || !wa) {
+    alert('Nama dan WhatsApp wajib diisi!');
+    return;
+  }
+  
+  const message = `Halo min, mau order panel Pterodactyl%0A%0A` +
+                  `*Nama:* ${name}%0A` +
+                  `*WA:* ${wa}%0A` +
+                  `*Paket:* ${pkg}%0A` +
+                  `*Catatan:* ${note || '-'}`;
+  
+  window.open(`https://wa.me/6283183117616?text=${message}`, '_blank');
+  closeOrderModal();
+}
+
+function copyNumber() {
+  const number = document.getElementById('phoneNumber').textContent;
+  navigator.clipboard.writeText(number).then(() => {
+    alert('Nomor berhasil disalin!');
+  }).catch(() => {
+    prompt('Salin nomor ini:', number);
+  });
+}
+
+document.getElementById('orderModal').addEventListener('click', function(e) {
+  if (e.target === this) closeOrderModal();
+});
+</script>
+</body>
+</html>
